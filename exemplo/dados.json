@@ -1,0 +1,54 @@
+{
+  "energy": 2,
+  "social": 2,
+  "activities": [
+    {
+      "name": "Tea by the window",
+      "setting": "indoor",
+      "energy": 1,
+      "social": 0,
+      "minutes": 15,
+      "done": true
+    },
+    {
+      "name": "Walk around the block",
+      "setting": "outdoor",
+      "energy": 2,
+      "social": 1,
+      "minutes": 25,
+      "done": false
+    },
+    {
+      "name": "Video call family",
+      "setting": "online",
+      "energy": 2,
+      "social": 3,
+      "minutes": 35,
+      "done": true
+    },
+    {
+      "name": "Community class",
+      "setting": "outdoor",
+      "energy": 3,
+      "social": 3,
+      "minutes": 60,
+      "done": false
+    },
+    {
+      "name": "Write in a journal",
+      "setting": "indoor",
+      "energy": 1,
+      "social": 0,
+      "minutes": 20,
+      "done": false
+    },
+    {
+      "name": "Online book club",
+      "setting": "online",
+      "energy": 2,
+      "social": 2,
+      "minutes": 45,
+      "done": false
+    }
+  ]
+}
